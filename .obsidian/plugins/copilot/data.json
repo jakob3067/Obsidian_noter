@@ -318,7 +318,7 @@
   "inlineEditCommands": [],
   "projectList": [],
   "lastDismissedVersion": null,
-  "lastShownStartupVersion": "4.0.19",
+  "lastShownStartupVersion": "4.1.0",
   "passMarkdownImages": true,
   "enableAutonomousAgent": true,
   "enableCustomPromptTemplating": true,
@@ -456,15 +456,6 @@
     {
       "providerId": "3d6bb035-513b-402e-ac8e-e53395b32ed7",
       "info": {
-        "id": "opencode/glm-5.3-flash-free",
-        "displayName": "opencode/GLM-5.3-Flash Free"
-      },
-      "configuredModelId": "48ec4440-390b-4426-8040-b7624db89b99",
-      "configuredAt": 1792404969172
-    },
-    {
-      "providerId": "3d6bb035-513b-402e-ac8e-e53395b32ed7",
-      "info": {
         "id": "opencode/nemotron-3.5-super-vl-free",
         "displayName": "opencode/Nemotron 3.5 Super VL Free"
       },
@@ -492,29 +483,29 @@
     {
       "providerId": "3d6bb035-513b-402e-ac8e-e53395b32ed7",
       "info": {
-        "id": "opencode/inkling-2-small-free",
-        "displayName": "opencode/Inkling 2 Small Free"
+        "id": "opencode/hy4-flash-free",
+        "displayName": "opencode/Hy4 flash Free"
       },
-      "configuredModelId": "98e5a20e-72d2-4d4d-8e16-b5cab67abc68",
-      "configuredAt": 1794482515443
+      "configuredModelId": "e20a9f1b-ab36-45b1-9471-3dd1422ee2dd",
+      "configuredAt": 1794900123541
     },
     {
       "providerId": "3d6bb035-513b-402e-ac8e-e53395b32ed7",
       "info": {
-        "id": "opencode/longcat-2.5-free",
-        "displayName": "opencode/LongCat 2.5 Free"
+        "id": "opencode/tidepool-alpha-free",
+        "displayName": "opencode/Tidepool Alpha Free"
       },
-      "configuredModelId": "4ed5baab-89f9-4b73-8db0-1abb64c1d100",
-      "configuredAt": 1794482515444
+      "configuredModelId": "bdab9887-1c3c-4018-89e2-85eb76aeb9a7",
+      "configuredAt": 1795430551950
     },
     {
       "providerId": "3d6bb035-513b-402e-ac8e-e53395b32ed7",
       "info": {
-        "id": "opencode/minimax-m3.1-flash-free",
-        "displayName": "opencode/MiniMax M3.1 Flash Free"
+        "id": "opencode/seaglass-alpha-free",
+        "displayName": "opencode/Seaglass Alpha Free"
       },
-      "configuredModelId": "63251ed9-d500-4836-87de-303e4eb0d2a4",
-      "configuredAt": 1794482515444
+      "configuredModelId": "d2a972b0-88b1-4751-88eb-b135fa085889",
+      "configuredAt": 1795692398704
     }
   ],
   "backends": {

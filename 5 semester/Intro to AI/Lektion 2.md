@@ -25,8 +25,6 @@ Strong ai AGI
 
 Narrow ai 
 
-
-
 ```pdf-page
 Fuzzy_Logic_Control_201.pdf#6
 ```

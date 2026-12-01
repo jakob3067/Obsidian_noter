@@ -11,12 +11,14 @@
             "id": "10c3761463debd20",
             "type": "leaf",
             "state": {
-              "type": "pdf",
+              "type": "markdown",
               "state": {
-                "file": "5 semester/Intro to AI/PP/Reinforcment learning-6.pdf"
+                "file": "5 semester/Data strukture og algoritme/Opgaver.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-file-text",
-              "title": "Reinforcment learning-6"
+              "icon": "lucide-file",
+              "title": "Opgaver"
             }
           }
         ]
@@ -95,7 +97,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "5 semester/Statestik/Opgaver 1.md",
+                "file": "5 semester/Intro to robotics/Lektion 9.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -182,7 +184,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "5 semester/Intro to AI/PP/Reinforcment learning-6.pdf",
+                "file": "5 semester/Data strukture og algoritme/Opgaver.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -214,15 +216,32 @@
       "copilot:Open Copilot Agent Chat": false
     }
   },
-  "active": "10c3761463debd20",
+  "active": "3afe8821bdefcf72",
   "lastOpenFiles": [
-    "5 semester/Intro to AI/PP/Artificial_Intelligence_introduction.pdf",
+    "5 semester/Data strukture og algoritme/Portfølje opgave.md",
+    "5 semester/Intro to AI/Eksammen.md",
+    "5 semester/Statestik/Lektion 2.md",
+    "5 semester/Statestik/Lektion 1.md",
+    "5 semester/Statestik/Lektion 11.md",
+    "5 semester/Intro to AI/Lektion 2.md",
+    "5 semester/Intro to AI/Lektion 2 ex.md",
+    "5 semester/Intro to AI/Lektion 3.md",
+    "5 semester/Intro to AI/Lektion 1.md",
+    "5 semester/Intro to robotics/Exercices/UTF-8''weekly1_E26.pdf",
+    "5 semester/Intro to robotics/Exercices/UTF-8''RIC_PE_Bug_Quick-Ros-Guide.pdf",
+    "5 semester/Data strukture og algoritme/Opgaver.md",
+    "5 semester/Data strukture og algoritme/PP/02 - Kapitel 1, 2 og 3.pdf",
+    "5 semester/Intro to robotics/Lektion 9.md",
+    "5 semester/Intro to robotics/PP/L9.pdf",
+    "5 semester/Intro to robotics/PP/L7.pdf",
     "5 semester/Intro to AI/PP/Reinforcment learning-6.pdf",
+    "5 semester/Data strukture og algoritme/Lektion 5.md",
+    "README.md",
+    "5 semester/Intro to AI/PP/Artificial_Intelligence_introduction.pdf",
     "5 semester/Intro to AI/PP/Reinforcemnt-learning-4.pdf",
     "5 semester/Data strukture og algoritme/Lektion 8.md",
     "5 semester/Statestik/Lektion 8.md",
     "5 semester/Intro to AI/Lektion 8.md",
-    "5 semester/Data strukture og algoritme/PP/02 - Kapitel 1, 2 og 3.pdf",
     "5 semester/Data strukture og algoritme/Lekton 2.md",
     "5 semester/Intro to AI/Lektion 7.md",
     "5 semester/Intro to AI/Lektion 6.md",
@@ -233,25 +252,8 @@
     "5 semester/Intro to AI/Lektion 3 ex.md",
     "copilot/skills/copilot-fetch-x/SKILL.md",
     "HTML import/embedded_exam_notes.md",
-    "5 semester/Intro to robotics/Exercices/UTF-8''weekly1_E26.pdf",
-    "5 semester/Intro to robotics/Exercices/UTF-8''RIC_PE_Bug_Quick-Ros-Guide.pdf",
     "5 semester/Statestik/Lektion 6.md",
-    "5 semester/Intro to robotics/PP/L7.pdf",
-    "5 semester/Statestik/Very AI lektion 5.md",
-    "5 semester/Data strukture og algoritme/Lektion 5.md",
     "5 semester/Data strukture og algoritme/PP/05_06 - Kapitel 7 - sortering.pdf",
-    "copilot/skills/obsidian-cli/SKILL.md",
-    "copilot/skills/obsidian-cli/LICENSE",
-    "copilot/skills/obsidian-cli",
-    "copilot/skills/json-canvas/SKILL.md",
-    "copilot/skills/json-canvas/references/EXAMPLES.md",
-    "copilot/skills/obsidian-bases/SKILL.md",
-    "copilot/skills/obsidian-bases/references/EXAMPLES.md",
-    "copilot/skills/obsidian-bases/references/FUNCTIONS_REFERENCE.md",
-    "copilot/skills/obsidian-markdown/SKILL.md",
-    "copilot/skills/obsidian-markdown/references/PROPERTIES.md",
-    "copilot/skills/obsidian-markdown/references/EMBEDS.md",
-    "copilot/skills/obsidian-markdown/references/CALLOUTS.md",
     "Billeder/Pasted image 20260628122816.png",
     "Billeder/Pasted image 20260628122801.png",
     "Billeder/Pasted image 20260628122708.png",
